@@ -6,10 +6,10 @@ const Footer = () => {
   }
 
   return (
-    <div style={footerStyle}>
+    <footer style={footerStyle}>
       <br />
-      <em>Note app, Department of Computer Science, University of Helsinki 2023</em>
-    </div>
+      <em>© 2025 <a href="https://guillermojm.dev/">Guillermo/Software Engineer</a> — Note App. Full Stack Open, Univ. de Helsinki. </em>
+    </footer>
   )
 }
 
