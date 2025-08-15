@@ -1,4 +1,5 @@
 import useUser from "../hooks/useUser"
+import PropTypes from 'prop-types'
 
 const LoginForm = ({ login }) => {
   const {
@@ -37,6 +38,10 @@ const LoginForm = ({ login }) => {
       </form>
     </div>
   )
+}
+
+LoginForm.propTypes = {
+  login: PropTypes.func.isRequired
 }
 
 export default LoginForm
