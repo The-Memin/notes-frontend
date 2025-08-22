@@ -1,4 +1,4 @@
-import useUser from "../hooks/useUser"
+import useUser from '../hooks/useUser'
 import PropTypes from 'prop-types'
 
 const LoginForm = ({ login }) => {
@@ -23,7 +23,7 @@ const LoginForm = ({ login }) => {
           username
           <input
             value={username}
-            onChange={({target}) => handleUsernameChange(target.value)}
+            onChange={({ target }) => handleUsernameChange(target.value)}
           />
         </div>
         <div>
@@ -31,9 +31,9 @@ const LoginForm = ({ login }) => {
           <input
             type="password"
             value={password}
-            onChange={({target}) => handlePasswordChange(target.value)}
+            onChange={({ target }) => handlePasswordChange(target.value)}
           />
-      </div>
+        </div>
         <button type="submit">login</button>
       </form>
     </div>
